@@ -1,0 +1,326 @@
+{
+  "generator": "Cards Under Glass",
+  "snapshotFormatVersion": 2,
+  "publicSchemaVersion": 2,
+  "ownerKey": "28f8af707b195fb253be9309b00bec70077b2509e8427878ab15887358469caa",
+  "serial": "0000000019",
+  "publicFingerprint": "180dd7345330161038b0d8802b19fde9bc60757de9177f2e3c2264ea99e1b275",
+  "reportFormatVersion": 4,
+  "imagePipelineVersion": 1,
+  "card": {
+    "game": "Pokemon",
+    "setName": "Gym Heroes",
+    "cardName": "Lt. Surge",
+    "cardNumber": "17",
+    "year": "1995",
+    "language": "English",
+    "variant": null,
+    "rarity": "Holo Rare",
+    "manufacturer": "Pokemon Company",
+    "inspection": {
+      "centeringGrade": 100,
+      "cornersGrade": 20,
+      "edgesGrade": 45,
+      "surfaceGrade": 25,
+      "estimatedGrade": 25,
+      "frontVerticalLeftTop": 360,
+      "frontVerticalLeftBottom": 350,
+      "frontVerticalRightTop": 360,
+      "frontVerticalRightBottom": 350,
+      "frontHorizontalUpperLeft": 300,
+      "frontHorizontalUpperRight": 350,
+      "frontHorizontalLowerLeft": 300,
+      "frontHorizontalLowerRight": 350,
+      "backVerticalLeftTop": 350,
+      "backVerticalLeftBottom": 300,
+      "backVerticalRightTop": 350,
+      "backVerticalRightBottom": 320,
+      "backHorizontalUpperLeft": 300,
+      "backHorizontalUpperRight": 300,
+      "backHorizontalLowerLeft": 350,
+      "backHorizontalLowerRight": 300,
+      "centeringNote": null,
+      "cornersNote": null,
+      "edgesNote": null,
+      "surfaceNote": null
+    },
+    "markers": [
+      {
+        "number": 1,
+        "side": "front",
+        "x": 0.9369791666666667,
+        "y": 0.819047619047619,
+        "note": "Crease"
+      },
+      {
+        "number": 2,
+        "side": "front",
+        "x": 0.7503125,
+        "y": 0.5523809523809524,
+        "note": "Scratch"
+      },
+      {
+        "number": 3,
+        "side": "front",
+        "x": 0.023645833333333335,
+        "y": 0.9904761904761905,
+        "note": "Peeled corner"
+      },
+      {
+        "number": 4,
+        "side": "front",
+        "x": 0.9503125,
+        "y": 0.8976190476190476,
+        "note": "light crease"
+      },
+      {
+        "number": 5,
+        "side": "back",
+        "x": 0.09697916666666667,
+        "y": 0.7690476190476191,
+        "note": "heavy creasing"
+      },
+      {
+        "number": 6,
+        "side": "back",
+        "x": 0.0903125,
+        "y": 0.8595238095238096,
+        "note": "heavy creasing"
+      },
+      {
+        "number": 7,
+        "side": "front",
+        "x": 0.7636458333333334,
+        "y": 0.1380952380952381,
+        "note": "pressure mark"
+      },
+      {
+        "number": 8,
+        "side": "front",
+        "x": 0.6569791666666667,
+        "y": 0.02857142857142857,
+        "note": "edge jack"
+      },
+      {
+        "number": 9,
+        "side": "back",
+        "x": 0.3503125,
+        "y": 0.06666666666666667,
+        "note": "multiple creases"
+      },
+      {
+        "number": 10,
+        "side": "back",
+        "x": 0.16364583333333332,
+        "y": 0.5285714285714286,
+        "note": "long pressure scratch"
+      },
+      {
+        "number": 11,
+        "side": "back",
+        "x": 0.7769791666666667,
+        "y": 0.4666666666666667,
+        "note": "Stain"
+      },
+      {
+        "number": 12,
+        "side": "front",
+        "x": 0.5636458333333333,
+        "y": 0.5857142857142857,
+        "note": "ink spots"
+      }
+    ],
+    "photos": [
+      {
+        "assetKey": "full-front",
+        "slot": "full_front",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": "media/0000000019/full-front-catalogue.webp",
+        "preview": "media/0000000019/full-front-preview.webp",
+        "large": "media/0000000019/full-front-large.webp",
+        "label": "Front",
+        "contentFingerprint": "3ea3641712fe78347c93cb34f241b9786f4c61af3436725b9e3d4844009e5682",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "full-back",
+        "slot": "full_back",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000019/full-back-preview.webp",
+        "large": "media/0000000019/full-back-large.webp",
+        "label": "Back",
+        "contentFingerprint": "d764f51ebf542b8dba292ab07f09d46caa3d727d14115d4532e987fd036f8f9a",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "edge-right",
+        "slot": "edge_right",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000019/edge-right-preview.webp",
+        "large": "media/0000000019/edge-right-large.webp",
+        "label": "Right",
+        "contentFingerprint": "8ebba787c48f787097cd9cc198e851b79ac03ed49360ca6471112b3840b80f7e",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "edge-bottom",
+        "slot": "edge_bottom",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000019/edge-bottom-preview.webp",
+        "large": "media/0000000019/edge-bottom-large.webp",
+        "label": "Bottom",
+        "contentFingerprint": "064e15ece609cd6467c58e30bf102634df456b846f1450b9eac7c2245f293f70",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "edge-left",
+        "slot": "edge_left",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000019/edge-left-preview.webp",
+        "large": "media/0000000019/edge-left-large.webp",
+        "label": "Left",
+        "contentFingerprint": "792e90d8fc4371bd85c3335998e1f0c09b3e199c3c4666dc8554ed8b8a195a4e",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "corner-top-left",
+        "slot": "corner_top_left",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000019/corner-top-left-preview.webp",
+        "large": "media/0000000019/corner-top-left-large.webp",
+        "label": "Top Left",
+        "contentFingerprint": "51e7cb408e0951468ce0c0ae94ec267f51b4adcf03547c42685eaf5802f84466",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "corner-top-right",
+        "slot": "corner_top_right",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000019/corner-top-right-preview.webp",
+        "large": "media/0000000019/corner-top-right-large.webp",
+        "label": "Top Right",
+        "contentFingerprint": "9c912dc6902b0407eb73a1dc652a9939d3bb93618b91aff5a1204d077f82a298",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "corner-bottom-left",
+        "slot": "corner_bottom_left",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000019/corner-bottom-left-preview.webp",
+        "large": "media/0000000019/corner-bottom-left-large.webp",
+        "label": "Bottom Left",
+        "contentFingerprint": "49b91cada05622d7a4cee8e2ef5c57c70f1afdd9f06b102efd843791da7bbb48",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "corner-bottom-right",
+        "slot": "corner_bottom_right",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000019/corner-bottom-right-preview.webp",
+        "large": "media/0000000019/corner-bottom-right-large.webp",
+        "label": "Bottom Right",
+        "contentFingerprint": "39fbbe354307740fe4bb2709a3285fea3eff61560b5cea94a2cf2d7a22ebf276",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "edge-top",
+        "slot": "edge_top",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000019/edge-top-preview.webp",
+        "large": "media/0000000019/edge-top-large.webp",
+        "label": "Top",
+        "contentFingerprint": "8aa2e545d58562bd3f54ac61ea6eca463f445ddfb247c734e7acba4a8ee37327",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-01",
+        "slot": null,
+        "title": null,
+        "originalFilename": "0000000019 extras dirty.JPG",
+        "catalogue": null,
+        "preview": "media/0000000019/evidence-01-preview.webp",
+        "large": "media/0000000019/evidence-01-large.webp",
+        "label": "0000000019 extras dirty.JPG",
+        "contentFingerprint": "824ca9a82a331fd0618319485b3600354b764ae896c2c5bc0d4b82ee3f91b620",
+        "markerNumbers": [
+          11
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-02",
+        "slot": null,
+        "title": null,
+        "originalFilename": "0000000019 extras ink spots.JPG",
+        "catalogue": null,
+        "preview": "media/0000000019/evidence-02-preview.webp",
+        "large": "media/0000000019/evidence-02-large.webp",
+        "label": "0000000019 extras ink spots.JPG",
+        "contentFingerprint": "4882428bfbad975e5885a775d957f7d861a1cff57231c4844544ed47ae9ebbbc",
+        "markerNumbers": [
+          12
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-03",
+        "slot": null,
+        "title": null,
+        "originalFilename": "0000000019 extras right side crease.JPG",
+        "catalogue": null,
+        "preview": "media/0000000019/evidence-03-preview.webp",
+        "large": "media/0000000019/evidence-03-large.webp",
+        "label": "0000000019 extras right side crease.JPG",
+        "contentFingerprint": "a292b20b4b35af3e0c4855acb6ed94cb83ee1b0d284dc106caa41140731112f4",
+        "markerNumbers": [
+          1
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-04",
+        "slot": null,
+        "title": null,
+        "originalFilename": "2020_0101_000253_005.JPG",
+        "catalogue": null,
+        "preview": "media/0000000019/evidence-04-preview.webp",
+        "large": "media/0000000019/evidence-04-large.webp",
+        "label": "2020_0101_000253_005.JPG",
+        "contentFingerprint": "75ff3bc91401fb0d32832207d7aab4c7979a6e20512f28ffbca926cfb7a10fbd",
+        "markerNumbers": [
+          2
+        ],
+        "imagePipelineVersion": 1
+      }
+    ]
+  }
+}

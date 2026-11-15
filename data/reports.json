@@ -1,5 +1,16 @@
 [
   {
+    "serial": "0000000019",
+    "cardName": "Lt. Surge",
+    "cardNumber": "17",
+    "game": "Pokemon",
+    "set": "Gym Heroes",
+    "variant": null,
+    "estimatedGrade": "2.5",
+    "url": "cards/0000000019/",
+    "frontThumbnail": "media/0000000019/full-front-catalogue.webp"
+  },
+  {
     "serial": "0000000017",
     "cardName": "Sliver Queen",
     "cardNumber": null,

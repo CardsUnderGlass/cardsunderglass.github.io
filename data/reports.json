@@ -1,5 +1,16 @@
 [
   {
+    "serial": "0000000020",
+    "cardName": "Vaporeon",
+    "cardNumber": "12",
+    "game": "Pokemon",
+    "set": "Jungle",
+    "variant": null,
+    "estimatedGrade": "4.0",
+    "url": "cards/0000000020/",
+    "frontThumbnail": "media/0000000020/full-front-catalogue.webp"
+  },
+  {
     "serial": "0000000019",
     "cardName": "Lt. Surge",
     "cardNumber": "17",

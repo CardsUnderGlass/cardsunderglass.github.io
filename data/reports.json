@@ -1,5 +1,16 @@
 [
   {
+    "serial": "0000000021",
+    "cardName": "Potion",
+    "cardNumber": "110",
+    "game": "Pokemon",
+    "set": "Legendary Collection",
+    "variant": null,
+    "estimatedGrade": "4.0",
+    "url": "cards/0000000021/",
+    "frontThumbnail": "media/0000000021/full-front-catalogue.webp"
+  },
+  {
     "serial": "0000000020",
     "cardName": "Vaporeon",
     "cardNumber": "12",

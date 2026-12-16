@@ -1,5 +1,16 @@
 [
   {
+    "serial": "0000000022",
+    "cardName": "Machamp",
+    "cardNumber": "008",
+    "game": "Pokemon",
+    "set": "Deck Exclusives",
+    "variant": "First Edition",
+    "estimatedGrade": "3.5",
+    "url": "cards/0000000022/",
+    "frontThumbnail": "media/0000000022/full-front-catalogue.webp"
+  },
+  {
     "serial": "0000000021",
     "cardName": "Potion",
     "cardNumber": "110",

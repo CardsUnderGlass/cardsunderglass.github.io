@@ -1,0 +1,409 @@
+{
+  "generator": "Cards Under Glass",
+  "snapshotFormatVersion": 2,
+  "publicSchemaVersion": 2,
+  "ownerKey": "28f8af707b195fb253be9309b00bec70077b2509e8427878ab15887358469caa",
+  "serial": "0000000022",
+  "publicFingerprint": "449818da1da50d3f4fa92780166cc42523c48b694ccae2aa03a68961f76a5358",
+  "reportFormatVersion": 4,
+  "imagePipelineVersion": 1,
+  "card": {
+    "game": "Pokemon",
+    "setName": "Deck Exclusives",
+    "cardName": "Machamp",
+    "cardNumber": "008",
+    "year": "1995",
+    "language": "English",
+    "variant": "First Edition",
+    "rarity": "Holo Rare",
+    "manufacturer": "Wizards",
+    "inspection": {
+      "centeringGrade": 100,
+      "cornersGrade": 30,
+      "edgesGrade": 45,
+      "surfaceGrade": 30,
+      "estimatedGrade": 35,
+      "frontVerticalLeftTop": 360,
+      "frontVerticalLeftBottom": 360,
+      "frontVerticalRightTop": 360,
+      "frontVerticalRightBottom": 360,
+      "frontHorizontalUpperLeft": 300,
+      "frontHorizontalUpperRight": 340,
+      "frontHorizontalLowerLeft": 300,
+      "frontHorizontalLowerRight": 340,
+      "backVerticalLeftTop": 350,
+      "backVerticalLeftBottom": 350,
+      "backVerticalRightTop": 350,
+      "backVerticalRightBottom": 350,
+      "backHorizontalUpperLeft": 300,
+      "backHorizontalUpperRight": 300,
+      "backHorizontalLowerLeft": 300,
+      "backHorizontalLowerRight": 300,
+      "centeringNote": null,
+      "cornersNote": null,
+      "edgesNote": null,
+      "surfaceNote": null
+    },
+    "markers": [
+      {
+        "number": 1,
+        "side": "front",
+        "x": 0.5236458333333334,
+        "y": 0.5523809523809524,
+        "note": "Long silvering tear"
+      },
+      {
+        "number": 2,
+        "side": "front",
+        "x": 0.17697916666666666,
+        "y": 0.5285714285714286,
+        "note": "Long silvering tear"
+      },
+      {
+        "number": 3,
+        "side": "front",
+        "x": 0.43697916666666664,
+        "y": 0.09523809523809523,
+        "note": "Silvering"
+      },
+      {
+        "number": 4,
+        "side": "front",
+        "x": 0.6169791666666666,
+        "y": 0.08095238095238096,
+        "note": "Silvering"
+      },
+      {
+        "number": 5,
+        "side": "front",
+        "x": 0.4769791666666667,
+        "y": 0.32857142857142857,
+        "note": "Severing hairlines and scratching all over"
+      },
+      {
+        "number": 6,
+        "side": "front",
+        "x": 0.5036458333333333,
+        "y": 0.9380952380952381,
+        "note": "Black dots"
+      },
+      {
+        "number": 7,
+        "side": "front",
+        "x": 0.8503125,
+        "y": 0.680952380952381,
+        "note": "Silvering"
+      },
+      {
+        "number": 8,
+        "side": "back",
+        "x": 0.2303125,
+        "y": 0.05714285714285714,
+        "note": "Whitening"
+      },
+      {
+        "number": 9,
+        "side": "back",
+        "x": 0.9769791666666666,
+        "y": 0.3047619047619048,
+        "note": "Whitening"
+      },
+      {
+        "number": 10,
+        "side": "back",
+        "x": 0.4903125,
+        "y": 0.9619047619047619,
+        "note": "Whitening"
+      },
+      {
+        "number": 11,
+        "side": "back",
+        "x": 0.9836458333333333,
+        "y": 0.6285714285714286,
+        "note": "Whitening"
+      },
+      {
+        "number": 12,
+        "side": "back",
+        "x": 0.9369791666666667,
+        "y": 0.9761904761904762,
+        "note": "Whitening, softening"
+      },
+      {
+        "number": 13,
+        "side": "front",
+        "x": 0.7703125,
+        "y": 0.9785714285714285,
+        "note": "scuffs"
+      }
+    ],
+    "photos": [
+      {
+        "assetKey": "full-front",
+        "slot": "full_front",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": "media/0000000022/full-front-catalogue.webp",
+        "preview": "media/0000000022/full-front-preview.webp",
+        "large": "media/0000000022/full-front-large.webp",
+        "label": "Front",
+        "contentFingerprint": "fe89cd32cc71146a73e5fbff2c7f903d07c742e26e6b4303aa55067b91d2ce67",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "full-back",
+        "slot": "full_back",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000022/full-back-preview.webp",
+        "large": "media/0000000022/full-back-large.webp",
+        "label": "Back",
+        "contentFingerprint": "edd1bc4550ad464988b9f4dc4450e787c252503257bd9603b917d9ac7c07acdb",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "corner-top-left",
+        "slot": "corner_top_left",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000022/corner-top-left-preview.webp",
+        "large": "media/0000000022/corner-top-left-large.webp",
+        "label": "Top Left",
+        "contentFingerprint": "89d13fec061df063c4fc1caace28fa9a873721d8f708335170937b3f361ab4e1",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "corner-top-right",
+        "slot": "corner_top_right",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000022/corner-top-right-preview.webp",
+        "large": "media/0000000022/corner-top-right-large.webp",
+        "label": "Top Right",
+        "contentFingerprint": "5e497ecbb86eb77a5c1224fc985b419343667b7df6c4a9fbe6df34a2b39ca628",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "corner-bottom-left",
+        "slot": "corner_bottom_left",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000022/corner-bottom-left-preview.webp",
+        "large": "media/0000000022/corner-bottom-left-large.webp",
+        "label": "Bottom Left",
+        "contentFingerprint": "300be733ce9519e040bc798224316b7e31acef78cc913b6964610c8c98e8a4c2",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "corner-bottom-right",
+        "slot": "corner_bottom_right",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000022/corner-bottom-right-preview.webp",
+        "large": "media/0000000022/corner-bottom-right-large.webp",
+        "label": "Bottom Right",
+        "contentFingerprint": "13054fbf1085f9a5a445234ba53507a705369f17e88bdf6182d48dbb495f396d",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "edge-top",
+        "slot": "edge_top",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000022/edge-top-preview.webp",
+        "large": "media/0000000022/edge-top-large.webp",
+        "label": "Top",
+        "contentFingerprint": "2fdc41360de7cc00e0ed2619737c393cf3397cbf5814123bf2581f5b38051c27",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "edge-bottom",
+        "slot": "edge_bottom",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000022/edge-bottom-preview.webp",
+        "large": "media/0000000022/edge-bottom-large.webp",
+        "label": "Bottom",
+        "contentFingerprint": "f3b11b33f22067c5b02c7e3aec147843a419e96b760ec2e721a6f7ceed994614",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "edge-right",
+        "slot": "edge_right",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000022/edge-right-preview.webp",
+        "large": "media/0000000022/edge-right-large.webp",
+        "label": "Right",
+        "contentFingerprint": "7f66ac17ae44793245e6cfb366ba1138b295f14d73a6143bed0cd6453c779b07",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "edge-left",
+        "slot": "edge_left",
+        "title": null,
+        "originalFilename": null,
+        "catalogue": null,
+        "preview": "media/0000000022/edge-left-preview.webp",
+        "large": "media/0000000022/edge-left-large.webp",
+        "label": "Left",
+        "contentFingerprint": "eb0d115ea7b41a3358e3606bd7f30771fcb8c7ac10ae7d3b332c9830d3aa1f5d",
+        "markerNumbers": [],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-01",
+        "slot": null,
+        "title": null,
+        "originalFilename": "2020_0105_094420_001.JPG",
+        "catalogue": null,
+        "preview": "media/0000000022/evidence-01-preview.webp",
+        "large": "media/0000000022/evidence-01-large.webp",
+        "label": "2020_0105_094420_001.JPG",
+        "contentFingerprint": "0612d7c3fad5c365ff7db940914133de7f9ae7bf40c9c9ca55a5423ed2ba868b",
+        "markerNumbers": [
+          1
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-02",
+        "slot": null,
+        "title": null,
+        "originalFilename": "2020_0105_094438_002.JPG",
+        "catalogue": null,
+        "preview": "media/0000000022/evidence-02-preview.webp",
+        "large": "media/0000000022/evidence-02-large.webp",
+        "label": "2020_0105_094438_002.JPG",
+        "contentFingerprint": "36bd4cea206766d7d453b876ae25d5348a89f46ca90b3acbff36f625dc9d0cae",
+        "markerNumbers": [
+          2
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-03",
+        "slot": null,
+        "title": null,
+        "originalFilename": "2020_0105_094448_003.JPG",
+        "catalogue": null,
+        "preview": "media/0000000022/evidence-03-preview.webp",
+        "large": "media/0000000022/evidence-03-large.webp",
+        "label": "2020_0105_094448_003.JPG",
+        "contentFingerprint": "0d00f40aa228bbed33fa7bef71ebcd9a450540b228ac12b7097d21f645ff7dec",
+        "markerNumbers": [
+          5
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-04",
+        "slot": null,
+        "title": null,
+        "originalFilename": "2020_0105_094502_004.JPG",
+        "catalogue": null,
+        "preview": "media/0000000022/evidence-04-preview.webp",
+        "large": "media/0000000022/evidence-04-large.webp",
+        "label": "2020_0105_094502_004.JPG",
+        "contentFingerprint": "8edb9a8879d03f9221e15c9d4478924bf2af6e1b8e2a5776767c49047ae2950c",
+        "markerNumbers": [
+          4,
+          3
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-05",
+        "slot": null,
+        "title": null,
+        "originalFilename": "2020_0105_094518_005.JPG",
+        "catalogue": null,
+        "preview": "media/0000000022/evidence-05-preview.webp",
+        "large": "media/0000000022/evidence-05-large.webp",
+        "label": "2020_0105_094518_005.JPG",
+        "contentFingerprint": "833dcd76e45d4e5fba90253de36d020668d8bc483856ecf098e19ee28a01e9f1",
+        "markerNumbers": [
+          1
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-06",
+        "slot": null,
+        "title": null,
+        "originalFilename": "2020_0105_094542_006.JPG",
+        "catalogue": null,
+        "preview": "media/0000000022/evidence-06-preview.webp",
+        "large": "media/0000000022/evidence-06-large.webp",
+        "label": "2020_0105_094542_006.JPG",
+        "contentFingerprint": "91b5042b8fe392ec37f60732f50a84feab8858e692274319a60f2e91e700c8ce",
+        "markerNumbers": [
+          13
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-07",
+        "slot": null,
+        "title": null,
+        "originalFilename": "2020_0105_094558_007.JPG",
+        "catalogue": null,
+        "preview": "media/0000000022/evidence-07-preview.webp",
+        "large": "media/0000000022/evidence-07-large.webp",
+        "label": "2020_0105_094558_007.JPG",
+        "contentFingerprint": "3c912a84a97aad7b24c816a3f1cb2b7de6eb98257570b0aa959f354511c4e6fa",
+        "markerNumbers": [
+          6
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-08",
+        "slot": null,
+        "title": null,
+        "originalFilename": "2020_0105_094642_008.JPG",
+        "catalogue": null,
+        "preview": "media/0000000022/evidence-08-preview.webp",
+        "large": "media/0000000022/evidence-08-large.webp",
+        "label": "2020_0105_094642_008.JPG",
+        "contentFingerprint": "2e708f8902d12904752ff41189e92eae2cb62907364fc2f35c44607d1de3b80f",
+        "markerNumbers": [
+          8
+        ],
+        "imagePipelineVersion": 1
+      },
+      {
+        "assetKey": "evidence-09",
+        "slot": null,
+        "title": null,
+        "originalFilename": "2020_0105_094709_010.JPG",
+        "catalogue": null,
+        "preview": "media/0000000022/evidence-09-preview.webp",
+        "large": "media/0000000022/evidence-09-large.webp",
+        "label": "2020_0105_094709_010.JPG",
+        "contentFingerprint": "f4105685f53b6f39ed5ab5c6b19d7b2ec34f30897dfc34499283c8df7e91a3f5",
+        "markerNumbers": [
+          12
+        ],
+        "imagePipelineVersion": 1
+      }
+    ]
+  }
+}
